@@ -2,7 +2,6 @@
 >欢迎来到 SkyOrange-ChatAI 的wiki , 在这里开启 Langchain 与大模型的邂逅!
 
 🌍 [READ THIS IN ENGLISH](README_en.md)
-🌍 [日本語で読む](README_ja.md)
 
 # 项目简介
 📃 **SkyOrange-ChatAI** 
